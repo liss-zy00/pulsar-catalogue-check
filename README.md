@@ -1,0 +1,64 @@
+# Pulsar catalogue check
+
+**In version 2.9.0 of the ATNF Pulsar Catalogue, 41 pulsars have at least one wrong or missing value. The largest group: 19 pulsars have the two components of their proper motion swapped.**
+
+The [ATNF Pulsar Catalogue](https://www.atnf.csiro.au/research/pulsar/psrcat/) (4,503 pulsars) is the reference list used in almost every pulsar study. This project tests each entry against itself, then compares the suspicious ones with the paper they cite.
+
+## Findings
+
+Seen on 30 December 2026. Every row was compared with the cited paper.
+
+**1. Proper motions swapped in 19 pulsars.** Values from McEwen et al. (2024, `msk+24`) have ecliptic longitude stored as latitude, and the reverse. Some entries also have a proper motion in right ascension and declination from another paper. Converted to ecliptic, they agree with the paper and not with the catalogue:
+
+| Pulsar | Other papers, converted (lon, lat) | McEwen et al. (lon, lat) | Catalogue (lon, lat) |
+|---|---|---|---|
+| J0509+3801 | 2.4, −6.1 | 3.1, −7.0 | **−7.0, 3.1** |
+| J1327+3423 | −9.3, −0.2 | −8.49, 1.44 | **1.44, −8.49** |
+| J1434+7257 | 7.1, −5.3 | 7.31, −7.1 | **−7.1, 7.31** |
+| J1641+8049 | 2.0, 0.0 | 1.5, −0.14 | **−0.14, 1.50** |
+
+All in mas/yr. The total speed does not change, but the direction does. That matters for tracing a pulsar back to its birthplace.
+
+**2. Wrong position in 5 pulsars.** The position contradicts the pulsar's own name.
+
+| Pulsar | Catalogue | Paper |
+|---|---|---|
+| J1244-4708 | DECJ 47:08:01.9 | −47:08:01.9 |
+| J1816-0518 | DECJ 05:18:02.0 | −05:18:02.0 |
+| J0535-0231 | DECJ 02:31:50.196 | −02:31:50.196 |
+| J0514-4002E | RAJ 05:28:14.737 | 05:14:06.737 |
+| J1431-6328 | RAJ 14:13:21.23 | 14:31:21.23 |
+
+**3. Other wrong or missing values**: orbital decay, Shapiro delay, orbital epochs, eccentricity, flux and pulse width. The full list is in [`results/errors.csv`](results/errors.csv).
+
+**4. 35 pairs of entries may be the same pulsar listed twice**, for example J0146+3055 and J0146+31. These come from matching period, dispersion measure and position. They were not checked one by one.
+
+## Find what you need
+
+| You want | Go to |
+|---|---|
+| Every error, with the paper's value and a link | [`results/errors.csv`](results/errors.csv) |
+| The 19 swapped proper motions | [`results/swapped_proper_motions.csv`](results/swapped_proper_motions.csv) |
+| Possible duplicates | [`results/possible_duplicates.csv`](results/possible_duplicates.csv) |
+| Raw flags from the script | [`results/flags.csv`](results/flags.csv) |
+| The message to the catalogue team | [`notice_to_atnf.md`](notice_to_atnf.md) |
+
+## Reproduce
+
+Download the catalogue package from the ATNF site, then:
+
+```bash
+python code/check.py psrcat.db
+```
+
+Python 3, no other packages. The script raises the main flags. A flag is not an error: large but correct values, such as the orbital decay of J1302-6350, are also flagged. The comparison with the papers was done separately.
+
+## Limits
+
+- Independent work, not peer reviewed. Not yet confirmed by the catalogue team.
+- Some orbital decay values (−1.37, −10, 5.92, −2.3) may follow the habit of leaving out a power of ten. As plain numbers they are wrong.
+- Errors that look plausible cannot be found this way, so the list is not complete.
+
+## Cite and reuse
+
+See [`CITATION.cff`](CITATION.cff). Please also cite the catalogue: Manchester et al. 2005, AJ 129, 1993. Code under the [MIT licence](LICENSE).

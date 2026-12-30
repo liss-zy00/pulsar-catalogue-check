@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Pulsar catalogue check: errors in the ATNF Pulsar Catalogue 2.9.0"
+message: "If you use this work, please cite this repository and the ATNF Pulsar Catalogue (Manchester et al. 2005)."
+type: software
+authors:
+  - alias: Lizzy
+repository-code: "https://github.com/liss-zy00/pulsar-catalogue-check"
+license: MIT
+date-released: 2026-12-30

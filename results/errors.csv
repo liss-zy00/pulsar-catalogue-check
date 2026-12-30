@@ -1,0 +1,28 @@
+pulsar,field,catalogue_2.9.0,paper,link
+J1244-4708,DECJ,47:08:01.9,-47:08:01.9,https://arxiv.org/abs/2307.01477
+J1816-0518,DECJ,05:18:02.0,-05:18:02.0,https://arxiv.org/abs/2510.22910
+J0535-0231,DECJ,02:31:50.196,-02:31:50.196,https://arxiv.org/abs/2510.22910
+J0514-4002E,RAJ,05:28:14.73709,05:14:06.73709,https://arxiv.org/abs/2401.09872
+J0514-4002E,F1,7.3E-26 (same value as F2),-6.1727E-15; F2=7.3E-26,https://arxiv.org/abs/2401.09872
+J1431-6328,RAJ,14:13:21.23,14:31:21.23,https://arxiv.org/abs/1908.03163
+J1728-4608,PBDOT,3.35E-8,3.35E-10,https://arxiv.org/abs/2512.09339
+J1803-6707,PBDOT,1.05E-19 (this is FB1),PBDOT=-FB1*PB^2=-1.13E-10; FB1=1.05E-19,https://arxiv.org/abs/2212.08528
+J0509+3801,PBDOT,-1.37,-1.37E-12,https://arxiv.org/abs/2312.07471
+J1618-3921,PBDOT,-2.3,-2.26E-11,https://arxiv.org/abs/2409.03615
+J1748-2446av,PBDOT,-10,-10E-12,https://arxiv.org/abs/2403.17799
+J1748-2446aw,PBDOT,5.92,5.92E-12,https://arxiv.org/abs/2403.17799
+J0402+4825,A1,6.82461,not in the paper; this is the A1 of J1759+5036,https://arxiv.org/abs/2102.10214
+J1759+5036,TASC,57633.09399,"this is T0 (periastron), not TASC",https://arxiv.org/abs/2102.10214
+J1838+0024,EPS1/EPS2,-6.9E-6/-8.0E-6 (values of J0622+0339),-2.31E-5/-3.46E-5,https://arxiv.org/abs/2412.03062
+J1638-4417,S3000,7(2) mJy,0.07(2) mJy,https://arxiv.org/abs/1709.08864
+J1327-6222,S700,16(3) mJy,160(30) mJy,https://arxiv.org/abs/1709.08864
+J1910+1256,W50,014 ms,0.14 ms,https://arxiv.org/abs/astro-ph/0607640
+J1242-4712,FB0,missing,3.57418936E-5 Hz,https://arxiv.org/abs/2403.02646
+J1910-5320,FB0,missing,3.32132606E-5 Hz,https://arxiv.org/abs/2401.09928
+J0214+5222,T0,-2.1E-13,56638.6460,https://arxiv.org/abs/2305.13624
+J0514-4002E,H3,0.02,"0.02E-6 s (microseconds, factor missing)",https://arxiv.org/abs/2401.09872
+J1012-4235,H3,1.22,"1.22E-6 s (microseconds, factor missing)",https://arxiv.org/abs/2311.13563
+J1208-5936,H3,1.1,"1.1E-6 s (microseconds, factor missing)",https://arxiv.org/abs/2308.16802
+J1952+2630,H3,1.5,"1.5E-6 s (microseconds, factor missing)",https://arxiv.org/abs/2210.03464
+19 pulsars from msk+24 (see swapped_proper_motions.csv),PMELONG/PMELAT,swapped,"PMELONG=mu_lambda, PMELAT=mu_beta",https://arxiv.org/abs/2312.07471
+J1701-3006D,T0,55037.8870641,this is TASC (table note a); T0 = 55038.2196 in vcs+24,https://arxiv.org/abs/1112.2612

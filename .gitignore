@@ -1,0 +1,10 @@
+*
+!.gitignore
+!README.md
+!LICENSE
+!CITATION.cff
+!code/
+!code/*.py
+!results/
+!results/*.csv
+!notice_to_atnf.md
