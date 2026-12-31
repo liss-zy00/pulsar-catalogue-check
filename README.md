@@ -45,6 +45,8 @@ All in mas/yr. The total speed does not change, but the direction does. That mat
 
 Gaia DR4 already lists 3FGL J2221.6+6507 as an eclipsing pair with a period of 8.4487 h, and ZTF agrees. If the star is not the companion of a pulsar, the source of the gamma rays is still unknown. A spectrum of each star would settle it.
 
+**6. A search for new companions in the southern sky found none.** We took 184 stars that match an X-ray source inside a gamma-ray source without an identified origin, in the part of the sky that the ZTF telescope cannot see. 128 have at least 20 visits in Gaia DR4. The four clear periods all belong to known stars: three eclipsing pairs and one RR Lyrae. Another 40 stars show a false period close to 2 h, which comes from the way Gaia scans the sky. Anyone using Gaia light curves to look for short orbits should reject periods from 1.95 to 2.06 h unless other data confirm them.
+
 ## Find what you need
 
 | You want | Go to |
@@ -53,6 +55,7 @@ Gaia DR4 already lists 3FGL J2221.6+6507 as an eclipsing pair with a period of 8
 | The 19 swapped proper motions | [`results/swapped_proper_motions.csv`](results/swapped_proper_motions.csv) |
 | Possible duplicates | [`results/possible_duplicates.csv`](results/possible_duplicates.csv) |
 | The redback candidates and the confirmed pulsars, side by side | [`results/redback_candidates.csv`](results/redback_candidates.csv) |
+| The 184 southern stars and the verdict for each | [`results/southern_search.csv`](results/southern_search.csv) |
 | Raw flags from the script | [`results/flags.csv`](results/flags.csv) |
 | The message to the catalogue team | [`notice_to_atnf.md`](notice_to_atnf.md) |
 
@@ -71,6 +74,7 @@ Python 3, no other packages. The script raises the main flags. A flag is not an 
 - Independent work, not peer reviewed. Not yet confirmed by the catalogue team.
 - Some orbital decay values (−1.37, −10, 5.92, −2.3) may follow the habit of leaving out a power of ten. As plain numbers they are wrong.
 - The redback comparison uses only five confirmed pulsars. A pulsar with an unusual companion is not excluded.
+- The southern search can miss a companion that is faint or changes little: 56 of the 184 stars have too few visits, and 81 show no clear period.
 - Errors that look plausible cannot be found this way, so the list is not complete.
 
 ## Cite and reuse
