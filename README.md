@@ -33,6 +33,18 @@ All in mas/yr. The total speed does not change, but the direction does. That mat
 
 **4. 35 pairs of entries may be the same pulsar listed twice**, for example J0146+3055 and J0146+31. These come from matching period, dispersion measure and position. They were not checked one by one.
 
+**5. Three redback candidates that look like ordinary double stars.** Redbacks are pulsars with a small star as companion. These three come from lists of gamma-ray sources without an identified origin. Their light curves have two equal, sharp dips per orbit, 0.42 to 0.58 mag deep. In the five confirmed redbacks with two dips per orbit that we could measure in Gaia DR4, the change is never above 0.23 mag. Two touching stars that eclipse each other give exactly this shape.
+
+![Three candidates and three confirmed pulsars](figures/redback_candidates.png)
+
+| Candidate | Published orbit (h) | Our orbit (h) | Change in G (mag) |
+|---|---|---|---|
+| 4FGL J1701.8-2226 | 7.80 | 7.80 | 0.58 |
+| 3FGL J2221.6+6507 | 3.96 ([COBIPULSE](https://arxiv.org/abs/2410.18199)) | **8.449** | 0.50 |
+| 4FGL J0705.8-0004 | 7.49 | 7.49 | 0.42 |
+
+Gaia DR4 already lists 3FGL J2221.6+6507 as an eclipsing pair with a period of 8.4487 h, and ZTF agrees. If the star is not the companion of a pulsar, the source of the gamma rays is still unknown. A spectrum of each star would settle it.
+
 ## Find what you need
 
 | You want | Go to |
@@ -40,6 +52,7 @@ All in mas/yr. The total speed does not change, but the direction does. That mat
 | Every error, with the paper's value and a link | [`results/errors.csv`](results/errors.csv) |
 | The 19 swapped proper motions | [`results/swapped_proper_motions.csv`](results/swapped_proper_motions.csv) |
 | Possible duplicates | [`results/possible_duplicates.csv`](results/possible_duplicates.csv) |
+| The redback candidates and the confirmed pulsars, side by side | [`results/redback_candidates.csv`](results/redback_candidates.csv) |
 | Raw flags from the script | [`results/flags.csv`](results/flags.csv) |
 | The message to the catalogue team | [`notice_to_atnf.md`](notice_to_atnf.md) |
 
@@ -57,6 +70,7 @@ Python 3, no other packages. The script raises the main flags. A flag is not an 
 
 - Independent work, not peer reviewed. Not yet confirmed by the catalogue team.
 - Some orbital decay values (−1.37, −10, 5.92, −2.3) may follow the habit of leaving out a power of ten. As plain numbers they are wrong.
+- The redback comparison uses only five confirmed pulsars. A pulsar with an unusual companion is not excluded.
 - Errors that look plausible cannot be found this way, so the list is not complete.
 
 ## Cite and reuse
