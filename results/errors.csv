@@ -26,3 +26,4 @@ J1208-5936,H3,1.1,"1.1E-6 s (microseconds, factor missing)",https://arxiv.org/ab
 J1952+2630,H3,1.5,"1.5E-6 s (microseconds, factor missing)",https://arxiv.org/abs/2210.03464
 19 pulsars from msk+24 (see swapped_proper_motions.csv),PMELONG/PMELAT,swapped,"PMELONG=mu_lambda, PMELAT=mu_beta",https://arxiv.org/abs/2312.07471
 J1701-3006D,T0,55037.8870641,this is TASC (table note a); T0 = 55038.2196 in vcs+24,https://arxiv.org/abs/1112.2612
+J2215+4524,F0,0.36723529308,"0.367223663748 (TCB, MJD 59534) in mkgm24; the catalogue value is one turn per sidereal day too high",https://arxiv.org/abs/2302.12661
