@@ -7,7 +7,6 @@
 !code/*.py
 !results/
 !results/*.csv
-!notice_to_atnf.md
 
 !figures/
 !figures/*.png

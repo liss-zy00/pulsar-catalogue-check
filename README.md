@@ -57,7 +57,6 @@ Gaia DR4 already lists 3FGL J2221.6+6507 as an eclipsing pair with a period of 8
 | The redback candidates and the confirmed pulsars, side by side | [`results/redback_candidates.csv`](results/redback_candidates.csv) |
 | The 184 southern stars and the verdict for each | [`results/southern_search.csv`](results/southern_search.csv) |
 | Raw flags from the script | [`results/flags.csv`](results/flags.csv) |
-| The message to the catalogue team | [`notice_to_atnf.md`](notice_to_atnf.md) |
 
 ## Reproduce
 
