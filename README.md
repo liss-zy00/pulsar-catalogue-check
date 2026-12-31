@@ -90,7 +90,6 @@ python code/period_J2215.py J2215+45.tar     # needs numpy and astropy; data: ze
 
 - Independent work, not peer reviewed. Not yet confirmed by the catalogue team.
 - For J2215+4524 we did not have the pulse times of CHIME, only those of LOFAR.
-- An AI (Claude) helped with the analysis and the checks.
 - Some orbital decay values (−1.37, −10, 5.92, −2.3) may follow the habit of leaving out a power of ten. As plain numbers they are wrong.
 - The redback comparison uses only five confirmed pulsars. A pulsar with an unusual companion is not excluded.
 - The southern search can miss a companion that is faint or changes little: 56 of the 184 stars have too few visits, and 81 show no clear period.
