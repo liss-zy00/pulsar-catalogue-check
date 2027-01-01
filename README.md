@@ -1,6 +1,6 @@
 # Pulsar catalogue check
 
-**In version 2.9.0 of the ATNF Pulsar Catalogue, 42 pulsars have at least one wrong or missing value, and 64 pairs of entries look like the same pulsar listed twice. The largest group: 19 pulsars have the two components of their proper motion swapped.**
+**In version 2.9.0 of the ATNF Pulsar Catalogue, 42 pulsars have at least one wrong or missing value, and 64 pairs of entries look like the same pulsar listed twice: 58 are confirmed, 6 are probable. The largest group: 19 pulsars have the two components of their proper motion swapped.**
 
 The [ATNF Pulsar Catalogue](https://www.atnf.csiro.au/research/pulsar/psrcat/) (4,503 pulsars) is the reference list used in almost every pulsar study. This project tests each entry against itself, then compares the suspicious ones with the paper they cite.
 
@@ -34,7 +34,9 @@ All in mas/yr. The total speed does not change, but the direction does. That mat
 **4. 64 pairs of entries look like the same pulsar listed twice.** That is 63 entries too many, 1.4 % of the catalogue. An older name with a rough position often stays in the list after a better measurement comes under a new name.
 
 - We looked for pairs with the same period (within 0.1 %), the same dispersion measure and less than 1.5 degrees apart. There are 66. With the periods exchanged between pulsars, about 1 pair appears by chance, and never more than 4 in 300 tries. A second program finds the same 66.
-- Six pairs are the same source with little doubt. In J1954+4347 and J1954+4357, for example, the slowdown in one entry predicts the frequency in the other. 58 are probably the same, and were not checked one by one in the papers. Two of the 66, and one more from our first list, are doubtful.
+- Each pair was then checked in the papers. **58 pairs are the same pulsar.** In some, the paper says so: [Sengar et al. 2023](https://arxiv.org/abs/2302.00255) say that J1537-61, J1851+10 and J1901+13 were also found by other surveys. In most, the same survey published a rough position first and the timed one later, and both entries stayed. In six, the two entries agree so well that they can only be one source: in J1954+4347 and J1954+4357, the slowdown in one predicts the frequency in the other.
+- Six pairs are probably the same: the numbers agree, but no paper says it. Two of the 66, and one more from our first list, are doubtful.
+- The reason and the paper for each pair are in [`results/possible_duplicates.csv`](results/possible_duplicates.csv).
 - Our first version said 35 pairs. Many were missing.
 
 **5. The period of J2215+4524 is wrong by exactly one turn per sidereal day.** This pulsar is in the catalogue twice, with two periods:
@@ -69,7 +71,7 @@ Gaia DR4 already lists 3FGL J2221.6+6507 as an eclipsing pair with a period of 8
 |---|---|
 | Every error, with the paper's value and a link | [`results/errors.csv`](results/errors.csv) |
 | The 19 swapped proper motions | [`results/swapped_proper_motions.csv`](results/swapped_proper_motions.csv) |
-| Pairs that look like one pulsar, with a verdict for each | [`results/possible_duplicates.csv`](results/possible_duplicates.csv) |
+| Pairs that look like one pulsar, with the verdict, the reason and the paper for each | [`results/possible_duplicates.csv`](results/possible_duplicates.csv) |
 | The redback candidates and the confirmed pulsars, side by side | [`results/redback_candidates.csv`](results/redback_candidates.csv) |
 | The 184 southern stars and the verdict for each | [`results/southern_search.csv`](results/southern_search.csv) |
 | Raw flags from the script | [`results/flags.csv`](results/flags.csv) |
@@ -89,6 +91,7 @@ python code/period_J2215.py J2215+45.tar     # needs numpy and astropy; data: ze
 ## Limits
 
 - Independent work, not peer reviewed. Not yet confirmed by the catalogue team.
+- For pairs from one survey, "the same pulsar" means that the survey, the period, the dispersion measure and the area of sky agree. The papers do not always name the old entry.
 - For J2215+4524 we did not have the pulse times of CHIME, only those of LOFAR.
 - Some orbital decay values (−1.37, −10, 5.92, −2.3) may follow the habit of leaving out a power of ten. As plain numbers they are wrong.
 - The redback comparison uses only five confirmed pulsars. A pulsar with an unusual companion is not excluded.
